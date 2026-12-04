@@ -126,7 +126,8 @@
       "titre": "Meuble TV : sur mesure ou en kit, comment choisir ?",
       "service": "meubles-sur-mesure",
       "brief": "Critères : largeur du mur, passage des câbles, niche, rangement fermé, radiateur, box et consoles à ventiler. Quand le kit suffit, quand le sur mesure s'impose. Lien vers le service montage de meubles (kit) et vers la réalisation meuble TV de Romainville.",
-      "status": "pending"
+      "status": "published",
+      "publie_le": "2026-12-04"
     },
     {
       "slug": "monter-un-lit-mezzanine-ou-superpose",
