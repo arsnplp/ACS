@@ -142,7 +142,8 @@
       "titre": "Placard sur mesure dans une entrée : gagner du rangement sans encombrer",
       "service": "meubles-sur-mesure",
       "brief": "Entrées étroites des appartements anciens, compteurs et tableau électrique à laisser accessibles, faible profondeur, portes coulissantes ou battantes, banc et vide-poches intégrés, murs et sols pas d'équerre. Ce qu'apporte le sur mesure face au kit. Lien vers le service meubles sur mesure et une page ville.",
-      "status": "pending"
+      "status": "published",
+      "publie_le": "2026-12-11"
     },
     {
       "slug": "porte-de-meuble-gondolee-ou-placage-decolle",
@@ -170,6 +171,48 @@
       "titre": "Lavabo ou douche qui se vide mal : déboucher sans abîmer les canalisations",
       "service": "plomberie",
       "brief": "Cheveux, savon, calcaire : causes fréquentes. Nettoyer le siphon et la bonde, ventouse, furet manuel, pourquoi éviter les produits chimiques agressifs sur des canalisations anciennes, odeurs, bouchon sur la colonne commune en copropriété. Quand appeler le plombier. Lien vers le service plomberie et l'article fuite sous l'évier.",
+      "status": "pending"
+    },
+    {
+      "slug": "monter-un-meuble-haut-de-salle-de-bains",
+      "titre": "Monter et fixer un meuble de salle de bains : vasque, colonne et miroir",
+      "service": "montage-meubles",
+      "brief": "Spécificités de la salle de bains : humidité, murs carrelés à percer sans fendre les carreaux, cloisons en carreaux de plâtre des immeubles anciens, meuble suspendu à fixer solidement, colonne à stabiliser, miroir lumineux à raccorder par un électricien. Ordre du montage, coordination avec le plombier pour la vasque et le siphon. Lien vers le service montage de meubles, plomberie et l’article sur la fixation d’une armoire au mur.",
+      "status": "pending"
+    },
+    {
+      "slug": "chaise-qui-bouge-recoller-un-assemblage",
+      "titre": "Chaise qui bouge ou qui grince : recoller un assemblage plutôt que jeter",
+      "service": "reparation-meubles",
+      "brief": "Pourquoi les chaises se desserrent (tenons et mortaises, colle animale vieillie, chevilles, vis qui ont pris du jeu). Ce qu’il ne faut pas faire (vis ajoutées au hasard, colle sur l’ancienne colle, clous). Démontage, nettoyage des assemblages, recollage sous serre-joints. Cas des chaises bistrot et des chaises de salle à manger anciennes. Lien vers le service réparation de meubles et l’article rayures et taches sur un meuble en bois.",
+      "status": "pending"
+    },
+    {
+      "slug": "robinet-qui-goutte-joint-ou-cartouche",
+      "titre": "Robinet qui goutte : joint, cartouche ou robinet à changer ?",
+      "service": "plomberie",
+      "brief": "Distinguer robinet à clapet (deux poignées) et mitigeur à cartouche. Couper l’eau, démonter, identifier la pièce usée, emporter l’ancienne pièce en magasin. Calcaire fréquent en Île-de-France sans chiffre. Quand le remplacement complet devient plus raisonnable. Lien vers le service plomberie, l’article fuite sous l’évier et la réalisation de remplacement de mitigeur à Noisy-le-Sec.",
+      "status": "pending"
+    },
+    {
+      "slug": "refaire-les-joints-de-carrelage",
+      "titre": "Joints de carrelage noircis ou fissurés : nettoyer ou refaire ?",
+      "service": "renovation-interieure",
+      "brief": "Causes (humidité, mauvaise ventilation, produits inadaptés, mouvement du support). Nettoyage doux, rénovateur de joints, puis grattage et réfection complète. Différence entre joint ciment et joint silicone en périphérie. Signes d’un problème plus profond (carreau qui sonne creux, infiltration). Lien vers rénovation intérieure et une page ville (Bagnolet ou Montreuil).",
+      "status": "pending"
+    },
+    {
+      "slug": "prise-qui-chauffe-ou-qui-noircit",
+      "titre": "Prise électrique qui chauffe ou qui noircit : que faire tout de suite",
+      "service": "electricite",
+      "brief": "Signes d’alerte (odeur de brûlé, traces noires, prise qui bouge dans le mur, fiche chaude). Causes : bornes desserrées, multiprises en cascade, appareil puissant sur une prise fatiguée, ancienne installation. Geste immédiat : débrancher, couper le circuit au tableau, ne plus utiliser. Ce que fait l’électricien. Lien vers le service électricité et l’article disjoncteur qui saute.",
+      "status": "pending"
+    },
+    {
+      "slug": "rangement-sous-escalier-sur-mesure",
+      "titre": "Rangement sous escalier sur mesure : tiroirs, placards ou bureau",
+      "service": "meubles-sur-mesure",
+      "brief": "Pavillons et duplex de Seine-Saint-Denis : volume sous l’escalier souvent perdu. Options : tiroirs coulissants profonds, placards à portes, niche bureau, rangement à chaussures. Contraintes : marches et limon à respecter, hauteur variable, compteurs ou tuyaux éventuels, accès à garder. Prise de cotes. Lien vers le service meubles sur mesure, l’article dressing sous pente et une page ville (Noisy-le-Sec ou Romainville).",
       "status": "pending"
     }
   ]
