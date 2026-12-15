@@ -150,7 +150,8 @@
       "titre": "Porte de meuble gondolée ou placage décollé : ce qui se répare",
       "service": "reparation-meubles",
       "brief": "Causes (humidité, chaleur d'un four ou d'un radiateur, colle vieillie), différence entre bois massif, plaqué et panneau mélaminé, recollage du placage, redressage, remplacement d'une porte seule, quand la réparation ne vaut plus la peine. Lien vers le service réparation de meubles et l'article réparer ou remplacer un meuble abîmé.",
-      "status": "pending"
+      "status": "published",
+      "publie_le": "2026-12-15"
     },
     {
       "slug": "rafraichir-une-salle-de-bains-sans-tout-casser",
