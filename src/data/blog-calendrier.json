@@ -158,7 +158,8 @@
       "titre": "Rafraîchir une salle de bains sans tout casser : les options",
       "service": "renovation-interieure",
       "brief": "Joints de carrelage à refaire, silicone autour de la baignoire, peinture adaptée aux pièces humides, remplacement du meuble vasque, de la robinetterie et des accessoires, ventilation à vérifier. Ce qui reste possible sans dépose du carrelage, ce qui impose de plus gros travaux. Ordre des opérations. Lien vers rénovation intérieure et plomberie.",
-      "status": "pending"
+      "status": "published",
+      "publie_le": "2026-12-18"
     },
     {
       "slug": "installer-un-luminaire-au-plafond",
